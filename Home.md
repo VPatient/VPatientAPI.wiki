@@ -11,14 +11,17 @@ But if you want to host the API in a server, you can use any server that support
 ### Setting things up
 
 1- [Setting up the API](setting-up-the-api)
+
 2- [Setting up the MongoDB](setting-up-the-mongodb)
+
 3- [Setting up the GitHub Self-Hosted Runner](setting-up-the-github-self-hosted-runner)
+
 4- [Setting up CertBot](setting-up-the-certbot)
 
 ### How to use the API
 
-1- [Postman collection](postman-collection)
+[Postman collection](postman-collection)
 
 ### How to develop the API
 
-1- [Project Structure](project-structure)
+[Project Structure](project-structure)
