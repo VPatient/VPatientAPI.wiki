@@ -1,1 +1,1 @@
-Custom footer
+All rights reserved VPatient.
