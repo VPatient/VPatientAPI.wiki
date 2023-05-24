@@ -14,15 +14,15 @@ After selectin variables you have to change the apiURL variable if and only if y
 "apiURL": "<domain name>"
 ```
 
-[Postman apiURL variable](https://imgur.com/lLEv9tl.png)
+![Postman apiURL variable](https://imgur.com/lLEv9tl.png)
 
 Please make sure that you have logged in and get the token before testing the API. In your Postman collection you can see the 'Login' request. You can use this request to log in to the API. After logging in you can see the token in the response body. You can use this token to test the API.
 
-[Postman token](https://imgur.com/2yoXTf7.png)
+![Postman token](https://imgur.com/2yoXTf7.png)
 
 After getting token please set value in Authorization section of the collection.
 
-[Postman token](https://imgur.com/zpR66Ld.png)
+![Postman token](https://imgur.com/zpR66Ld.png)
 
 Then you'll be able to test the API. But if you are going to need an administrator privilege to test the API use Authorize endpoint to get the administrator privilege.
 Token is located in .env file which is located in the main directory of the API.
